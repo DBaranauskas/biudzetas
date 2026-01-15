@@ -14,7 +14,7 @@ if __name__ == "__main__":
             case 1:
                 # Tikrinama, ar sąskaitoje pakanka lėšų išėmimui
                 if savininkas1.balansas < 0:
-                    print(f"Nepakankamas sąskaitos likutis jūsų sumai išimti. Jūsų balansas: {savininkas1.balansas}")
+                    print(f"Nepakankamas sąskaitos likutis šiai sumai išimti. Jūsų balansas: {savininkas1.balansas}")
                 else:
                     # Išlaidų pridėjimas į biudžeto žurnalą
                     savininkas1.isimti()
